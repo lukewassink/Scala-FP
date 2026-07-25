@@ -28,7 +28,7 @@ case object MyNone extends MyOption[Nothing] {
 
   def flatMap[S](f: Nothing => MyOption[S]): MyOption[S] = MyNone
 
-  def filter(f: Any => Boolean): MyOption[Any] = MyNone
+  def filter(f: Nothing => Boolean): MyOption[Nothing] = MyNone
 
   def get: Nothing =
     throw new NoSuchElementException("None does not have a value to get")
